@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1025924869844",
+    "project_id": "mominbeledcisi-az",
+    "storage_bucket": "mominbeledcisi-az.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1025924869844:android:a402389d3482907dd59541",
+        "android_client_info": {
+          "package_name": "az.plus.mominbeledcisi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbEd8fO9JFVUKdOryzPzLdww5oUuQa7Ng"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
